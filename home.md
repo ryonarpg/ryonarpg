@@ -3,6 +3,8 @@
 ### v1版本（咕咕咕版本）
 
 > 随缘更新咯.
+>
+> **非官方声明**：本 Wiki（含原日文勝手に wiki 汉化版）及简体中文翻译补丁均为**非官方**玩家自建项目，与游戏原作者无官方关联；游戏本体及版权均归原作者所有。
 
 ### 指路
 
@@ -10,7 +12,7 @@
 
 [新版下载地址](https://rsaga.net/ja) 
 
-[简体中文翻译补丁 v0.3.0（适配 Classic Dev0164，含林檎/忍术全文本与图片）](https://github.com/ryonarpg/RyonaRPG-zh_CN/releases) 
+[简体中文翻译补丁（非官方，最新发布与适配版本见 Releases）](https://github.com/ryonarpg/RyonaRPG-zh_CN/releases) 
 
 [官方dc群](https://discord.gg/p62zz7b)
 
