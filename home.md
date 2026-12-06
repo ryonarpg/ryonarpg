@@ -10,7 +10,7 @@
 
 [新版下载地址](https://rsaga.net/ja) 
 
-[简体中文翻译补丁](https://github.com/ryonarpg/RyonaRPG-zh_CN/releases) 
+[简体中文翻译补丁 v0.3.0（适配 Classic Dev0164，含林檎/忍术全文本与图片）](https://github.com/ryonarpg/RyonaRPG-zh_CN/releases) 
 
 [官方dc群](https://discord.gg/p62zz7b)
 
